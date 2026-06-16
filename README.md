@@ -1,3 +1,37 @@
+# CineVerse — Static React Frontend (Assignment)
+
+Project implementing a static UI for a movie booking platform (CineVerse). This repository contains a React app with mock data, component-based pages for User, Theatre Owner, and Admin roles, and routing via `react-router-dom`.
+
+Screens implemented (static / mock):
+- Authentication: Login, Register
+- User Module: Dashboard, Movie Catalog, Movie Details, Location Selection, Theatre Selection, Screen Selection, Showtime Selection, Seat Selection, Booking Summary, Booking Confirmation, Profile, Settings, Booking History
+- Theatre Owner Module: Owner Dashboard, Add/Edit Movie, Manage Shows, View Bookings, Screen Management, Seat Layout Config
+- Admin Module: Admin Dashboard, Manage Users, Manage Theatres, Approve/Reject Theatres, Reports
+
+Folder structure (key files):
+- `src/context/AuthContext.js` — mock auth + ProtectedRoute
+- `src/data/mockData.js` — static mock arrays for movies, shows, theatres, seats
+- `src/components/` — `Navbar`, `Sidebar`, `MovieCard`, `Seat`
+- `src/pages/` — pages grouped by role (`Auth/`, `User/`, `Owner/`, `Admin/`)
+- `src/App.js` — router and route definitions
+
+How to run
+
+1. Install dependencies:
+
+```bash
+npm install
+```
+
+2. Start development server:
+
+```bash
+npm start
+```
+
+Notes
+- All data is mocked and UI is static; no backend integration.
+- Use usernames starting with `owner` or `admin` to simulate those roles. Any other username becomes a regular `user`.
 # Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
